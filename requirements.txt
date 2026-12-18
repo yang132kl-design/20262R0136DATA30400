@@ -1,0 +1,10 @@
+torch
+transformers
+datasets
+sentence-transformers
+accelerate>=1.1.0
+rank-bm25
+nltk
+pandas
+numpy
+tqdm
